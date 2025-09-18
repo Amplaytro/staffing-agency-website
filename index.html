@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentBridge Staffing - Your Trusted Recruitment Partner</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --text-dark: #333;
+            --text-light: #666;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        /* Header Styles */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-top {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 10px 0;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-top-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .contact-info span {
+            margin-right: 20px;
+        }
+
+        .social-links a {
+            color: var(--white);
+            margin-left: 15px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav {
+            background: var(--white);
+            padding: 15px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--secondary-color);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-menu li {
+            margin-left: 30px;
+        }
+
+        .nav-menu a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: var(--secondary-color);
+        }
+
+        .btn-primary {
+            background: var(--secondary-color);
+            color: var(--white);
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+
+        .btn-primary:hover {
+            background: #2980b9;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            padding: 150px 0 100px;
+            margin-top: 80px;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            padding: 10px 25px;
+            border: 2px solid var(--white);
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary-color);
+        }
+
+        .hero-image {
+            text-align: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Stats Section */
+        .stats {
+            background: var(--bg-light);
+            padding: 80px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item {
+            background: var(--white);
+            padding: 40px 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 18px;
+            color: var(--text-light);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .section-header p {
+            font-size: 18px;
+            color: var(--text-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            font-size: 48px;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Industries Section */
+        .industries {
+            background: var(--bg-light);
+            padding: 80px 0;
+        }
+
+        .industries-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .industry-item {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .industry-item:hover {
+            background: var(--secondary-color);
+            color: var(--white);
+            transform: translateY(-5px);
+        }
+
+        .industry-icon {
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: var(--secondary-color);
+        }
+
+        .industry-item:hover .industry-icon {
+            color: var(--white);
+        }
+
+        /* Job Listings Section */
+        .job-listings {
+            padding: 80px 0;
+        }
+
+        .job-filter {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            border: 2px solid var(--secondary-color);
+            background: transparent;
+            color: var(--secondary-color);
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--secondary-color);
+            color: var(--white);
+        }
+
+        .jobs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .job-card {
+            background: var(--white);
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 30px;
+            transition: all 0.3s;
+        }
+
+        .job-card:hover {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .job-title {
+            font-size: 22px;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .company-name {
+            color: var(--text-light);
+            font-size: 16px;
+        }
+
+        .job-type {
+            background: var(--secondary-color);
+            color: var(--white);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .job-details {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+            color: var(--text-light);
+            font-size: 14px;
+        }
+
+        .job-description {
+            color: var(--text-light);
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 20px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section a {
+            color: #b0b0b0;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            color: #b0b0b0;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .modal-content {
+            background-color: var(--white);
+            margin: 5% auto;
+            padding: 40px;
+            width: 80%;
+            max-width: 600px;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .close {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            font-size: 28px;
+            cursor: pointer;
+            color: var(--text-light);
+        }
+
+        .close:hover {
+            color: var(--text-dark);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: 32px;
+            }
+
+            .stats-grid,
+            .industries-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .jobs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="contact-info">
+                        <span>📧 info@talentbridge.com</span>
+                        <span>📞 +1 (555) 123-4567</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">🐦</a>
+                        <a href="#">💼</a>
+                        <a href="#">📷</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <div class="container">
+                <div class="nav-container">
+                    <a href="#" class="logo">Talent<span>Bridge</span></a>
+                    <ul class="nav-menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#jobs">Find Jobs</a></li>
+                        <li><a href="#employers">For Employers</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#" class="btn-primary" onclick="openModal('registerModal')">Register Now</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Connecting Talent with Opportunity</h1>
+                    <p>Your trusted partner in recruitment and staffing solutions. We match the right people with the right jobs.</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn-primary" onclick="openModal('jobSeekerModal')">Find Your Dream Job</a>
+                        <a href="#" class="btn-secondary" onclick="openModal('employerModal')">Hire Top Talent</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div style="background: rgba(255,255,255,0.1); padding: 100px; border-radius: 10px;">
+                        <h2 style="opacity: 0.8;">Professional Staffing Solutions</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Candidates Placed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Partner Companies</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">% Success Rate</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="25">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive staffing solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">👥</div>
+                    <h3>Permanent Staffing</h3>
+                    <p>Find the perfect full-time employees for your organization with our extensive candidate network and rigorous screening process.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⏰</div>
+                    <h3>Temporary Staffing</h3>
+                    <p>Quick access to qualified temporary staff for seasonal demands, special projects, or coverage during employee absences.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Executive Search</h3>
+                    <p>Specialized recruitment services for senior-level and executive positions, ensuring the best leadership for your company.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Contract Staffing</h3>
+                    <p>Flexible staffing solutions for project-based work with skilled professionals ready to contribute immediately.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔄</div>
+                    <h3>Temp-to-Perm</h3>
+                    <p>Try before you hire with our temp-to-permanent placement services, reducing hiring risks and ensuring the right fit.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>Payroll Services</h3>
+                    <p>Complete payroll management and administration services, allowing you to focus on your core business operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="industries">
+        <div class="container">
+            <div class="section-header">
+                <h2>Industries We Serve</h2>
+                <p>Expertise across diverse sectors</p>
+            </div>
+            <div class="industries-grid">
+                <div class="industry-item">
+                    <div class="industry-icon">💻</div>
+                    <h4>IT & Technology</h4>
+                </div>
+                <div class="industry-item">
+                    <div class="industry-icon">🏥</div>
+                    <h4>Healthcare</h4>
+                </div>
+                <div class="industry-item">
+                    <div class="industry-icon">🏭</div>
+                    <h4>Manufacturing</h4>
+                </div>
+                <div class="industry-item">
+                    <div class="industry-icon">💰</div>
+                    <h4>Finance</h4>
+                </div>
+                <div class="industry-item">
+                    <div class="industry-icon">🛒</div>
+                    <h4>Retail</h4>
+                </div>
+                <div class="industry-item">
+                    <div class="industry-icon">🎓</div>
+                    <h4>Education</h4>
+                </div>
+                <div class="industry-item">
+                    <div class="industry-icon">🏨</div>
+                    <h4>Hospitality</h4>
+                </div>
+                <div class="industry-item">
+                    <div class="industry-icon">🚚</div>
+                    <h4>Logistics</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Listings Section -->
+    <section class="job-listings" id="jobs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest Job Openings</h2>
+                <p>Explore exciting career opportunities</p>
+            </div>
+            <div class="job-filter">
+                <button class="filter-btn active" onclick="filterJobs('all')">All Jobs</button>
+                <button class="filter-btn" onclick="filterJobs('fulltime')">Full Time</button>
+                <button class="filter-btn" onclick="filterJobs('parttime')">Part Time</button>
+                <button class="filter-btn" onclick="filterJobs('contract')">Contract</button>
+                <button class="filter-btn" onclick="filterJobs('remote')">Remote</button>
+            </div>
+            <div class="jobs-grid" id="jobsGrid">
+                <div class="job-card" data-type="fulltime">
+                    <div class="job-header">
+                        <div>
+                            <h3 class="job-title">Senior Software Developer</h3>
+                            <p class="company-name">Tech Innovators Inc.</p>
+                        </div>
+                        <span class="job-type">Full Time</span>
+                    </div>
+                    <div class="job-details">
+                        <span>📍 New York, NY</span>
+                        <span>💰 $120k - $150k</span>
+                        <span>🕒 Posted 2 days ago</span>
+                    </div>
+                    <p class="job-description">
+                        We're seeking an experienced software developer to join our innovative team. You'll work on cutting-edge projects using modern technologies...
+                    </p>
+                    <a href="#" class="btn-primary" onclick="openModal('applyModal')">Apply Now</a>
+                </div>
+                <div class="job-card" data-type="contract">
+                    <div class="job-header">
+                        <div>
+                            <h3 class="job-title">Marketing Manager</h3>
+                            <p class="company-name">Global Marketing Solutions</p>
+                        </div>
+                        <span class="job-type">Contract</span>
+                    </div>
+                    <div class="job-details">
+                        <span>📍 Los Angeles, CA</span>
+                        <span>💰 $80k - $100k</span>
+                        <span>🕒 Posted 3 days ago</span>
+                    </div>
+                    <p class="job-description">
+                        Lead our marketing initiatives and develop strategies to enhance brand visibility. Experience in digital marketing required...
+                    </p>
+                    <a href="#" class="btn-primary" onclick="openModal('applyModal')">Apply Now</a>
+                </div>
+                <div class="job-card" data-type="remote">
+                    <div class="job-header">
+                        <div>
+                            <h3 class="job-title">Data Analyst</h3>
+                            <p class="company-name">Analytics Pro</p>
+                        </div>
+                        <span class="job-type">Remote</span>
+                    </div>
+                    <div class="job-details">
+                        <span>📍 Remote</span>
+                        <span>💰 $70k - $90k</span>
+                        <span>🕒 Posted 1 week ago</span>
+                    </div>
+                    <p class="job-description">
+                        Analyze complex data sets and provide actionable insights. Strong SQL and Python skills required. Work from anywhere...
+                    </p>
+                    <a href="#" class="btn-primary" onclick="openModal('applyModal')">Apply Now</a>
+                </div>
+                <div class="job-card" data-type="parttime">
+                    <div class="job-header">
+                        <div>
+                            <h3 class="job-title">Customer Service Representative</h3>
+                            <p class="company-name">Service Excellence Co.</p>
+                        </div>
+                        <span class="job-type">Part Time</span>
+                    </div>
+                    <div class="job-details">
+                        <span>📍 Chicago, IL</span>
+                        <span>💰 $18 - $22/hour</span>
+                        <span>🕒 Posted 4 days ago</span>
+                    </div>
+                    <p class="job-description">
+                        Provide exceptional customer service and support. Flexible hours available. Perfect for students or those seeking part-time work...
+                    </p>
+                    <a href="#" class="btn-primary" onclick="openModal('applyModal')">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Take the Next Step?</h2>
+            <p>Join thousands of satisfied job seekers and employers</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn-primary" style="background: white; color: var(--primary-color);" onclick="openModal('jobSeekerModal')">Upload Your Resume</a>
+                <a href="#" class="btn-secondary" onclick="openModal('employerModal')">Post a Job</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About TalentBridge</h3>
+                    <p>Leading staffing agency connecting top talent with exceptional opportunities since 1998.</p>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="#">📘</a>
+                        <a href="#">🐦</a>
+                        <a href="#">💼</a>
+                        <a href="#">📷</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>For Job Seekers</h3>
+                    <ul>
+                        <li><a href="#">Browse Jobs</a></li>
+                        <li><a href="#">Submit Resume</a></li>
+                        <li><a href="#">Career Resources</a></li>
+                        <li><a href="#">Salary Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>For Employers</h3>
+                    <ul>
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Search Resumes</a></li>
+                        <li><a href="#">Staffing Solutions</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📍 123 Business Ave, Suite 100</li>
+                        <li>New York, NY 10001</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📧 info@talentbridge.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TalentBridge Staffing. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Job Seeker Modal -->
+    <div id="jobSeekerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('jobSeekerModal')">&times;</span>
+            <h2>Register as Job Seeker</h2>
+            <form onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="experience">Years of Experience *</label>
+                    <select id="experience" name="experience" required>
+                        <option value="">Select Experience</option>
+                        <option value="0-1">0-1 years</option>
+                        <option value="2-5">2-5 years</option>
+                        <option value="5-10">5-10 years</option>
+                        <option value="10+">10+ years</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="resume">Upload Resume</label>
+                    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;">Submit Registration</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Employer Modal -->
+    <div id="employerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('employerModal')">&times;</span>
+            <h2>Register as Employer</h2>
+            <form onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="companyName">Company Name *</label>
+                    <input type="text" id="companyName" name="companyName" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactPerson">Contact Person *</label>
+                    <input type="text" id="contactPerson" name="contactPerson" required>
+                </div>
+                <div class="form-group">
+                    <label for="companyEmail">Company Email *</label>
+                    <input type="email" id="companyEmail" name="companyEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="companyPhone">Phone Number *</label>
+                    <input type="tel" id="companyPhone" name="companyPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="hiringNeeds">Hiring Needs *</label>
+                    <textarea id="hiringNeeds" name="hiringNeeds" required placeholder="Describe your staffing requirements..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Apply Modal -->
+    <div id="applyModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('applyModal')">&times;</span>
+            <h2>Apply for Position</h2>
+            <form onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="applicantName">Full Name *</label>
+                    <input type="text" id="applicantName" name="applicantName" required>
+                </div>
+                <div class="form-group">
+                    <label for="applicantEmail">Email Address *</label>
+                    <input type="email" id="applicantEmail" name="applicantEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="applicantPhone">Phone Number *</label>
+                    <input type="tel" id="applicantPhone" name="applicantPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="coverLetter">Cover Letter</label>
+                    <textarea id="coverLetter" name="coverLetter" placeholder="Tell us why you're perfect for this role..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="applicantResume">Upload Resume *</label>
+                    <input type="file" id="applicantResume" name="applicantResume" accept=".pdf,.doc,.docx" required>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('registerModal')">&times;</span>
+            <h2>Register Now</h2>
+            <div style="text-align: center; margin: 30px 0;">
+                <p style="margin-bottom: 30px;">Choose your registration type:</p>
+                <button class="btn-primary" style="margin: 10px;" onclick="closeModal('registerModal'); openModal('jobSeekerModal')">
+                    I'm a Job Seeker
+                </button>
+                <button class="btn-primary" style="margin: 10px;" onclick="closeModal('registerModal'); openModal('employerModal')">
+                    I'm an Employer
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Modal Functions
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = "block";
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = "none";
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modals = document.getElementsByClassName('modal');
+            for (let modal of modals) {
+                if (event.target == modal) {
+                    modal.style.display = "none";
+                }
+            }
+        }
+
+        // Handle form submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            alert('Thank you for your submission! We will contact you shortly.');
+            event.target.reset();
+            const modals = document.getElementsByClassName('modal');
+            for (let modal of modals) {
+                modal.style.display = "none";
+            }
+        }
+
+        // Animate stats on scroll
+        function animateStats() {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const target = parseInt(stat.getAttribute('data-target'));
+                const increment = target / 200;
+                let current = 0;
+                
+                const updateCount = () => {
+                    if (current < target) {
+                        current += increment;
+                        stat.textContent = Math.ceil(current);
+                        setTimeout(updateCount, 10);
+                    } else {
+                        stat.textContent = target + (stat.parentElement.querySelector('.stat-label').textContent.includes('%') ? '%' : '+');
+                    }
+                };
+                updateCount();
+            });
+        }
+
+        // Filter jobs
+        function filterJobs(type) {
+            const buttons = document.querySelectorAll('.filter-btn');
+            const jobs = document.querySelectorAll('.job-card');
+            
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Filter job cards
+            jobs.forEach(job => {
+                if (type === 'all' || job.getAttribute('data-type') === type) {
+                    job.style.display = 'block';
+                } else {
+                    job.style.display = 'none';
+                }
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Trigger animations when stats section is in view
+        const statsSection = document.querySelector('.stats');
+        const observer = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting) {
+                animateStats();
+                observer.unobserve(statsSection);
+            }
+        });
+        observer.observe(statsSection);
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
+            } else {
+                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            }
+        });
+    </script>
+</body>
+</html>
